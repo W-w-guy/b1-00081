@@ -84,8 +84,8 @@ def main():
           "| I01 | 删 rubric.md | V03 必红 |",
           "| I02 | data.json 删 price_fen 字段 | V02 必红 |",
           "| I03 | SOURCES.md 改一位 sha256 | V31 必红 |",
-          "| I04 | 删 wireframes/wf_products.png | V05 必红 |
-          | I05 | 把 README.md 写成 CRLF 字节（BIN_INJECT） | V35 必红 |",
+          "| I04 | 删 wireframes/wf_products.png | V05 必红 |",
+          "| I05 | 把 README.md 写成 CRLF 字节（BIN_INJECT） | V35 必红 |",
           "", "## 判据有判别力（正向自证）", "",
           "- V11 用 data.json 独立过滤算期望值，与浏览器 DOM 行数比对（两路不同源）",
           "- V12 与 data.json 的 min/max price_fen 比对",
