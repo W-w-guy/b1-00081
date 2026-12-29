@@ -1,0 +1,48 @@
+{
+ "code": "00081",
+ "scene": "企业官网",
+ "type": "Visual Coding 网站开发",
+ "difficulty": "困难",
+ "pid": "8360",
+ "title": "B1 Visual Coding 网站开发·企业官网·困难·#00081",
+ "topic": "一家工业泵阀制造企业的官网——参数表、产品类型（4 类：离心泵/闸阀/球阀/止回阀）与公称口径（5 档：DN25~DN600）筛选、中英双语与询价表单。",
+ "topic_en": "An industrial pump and valve maker website: spec table, product type (centrifugal pump/gate valve/ball valve/check valve) and nominal bore (DN25-DN600) filters, bilingual UI and an inquiry form.",
+ "company": "恒流泵阀制造有限公司",
+ "industry": "工业泵阀",
+ "rubric_count": 24,
+ "rubric_split": {
+  "视觉": 6,
+  "功能": 12,
+  "定量": 6
+ },
+ "func_points": [
+  "F01",
+  "F02",
+  "F03",
+  "F04",
+  "F05",
+  "F06",
+  "F07",
+  "F08",
+  "F09",
+  "F10",
+  "F11"
+ ],
+ "keywords": [
+  "工业泵阀",
+  "离心泵",
+  "闸阀",
+  "球阀",
+  "止回阀",
+  "公称口径"
+ ],
+ "data_rows": 24,
+ "data_fields": [
+  "code",
+  "name",
+  "f1",
+  "f2",
+  "price_fen",
+  "on_sale"
+ ]
+}

@@ -1,0 +1,194 @@
+[
+ {
+  "code": "PV-8-101",
+  "name": "离心泵标准型 DN25-DN50",
+  "f1": "离心泵",
+  "f2": "DN25-DN50",
+  "price_fen": 800,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-102",
+  "name": "离心泵高温型 DN65-DN100",
+  "f1": "离心泵",
+  "f2": "DN65-DN100",
+  "price_fen": 9113,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-103",
+  "name": "离心泵耐腐型 DN125-DN200",
+  "f1": "离心泵",
+  "f2": "DN125-DN200",
+  "price_fen": 8426,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-104",
+  "name": "离心泵标准型 DN250-DN400",
+  "f1": "离心泵",
+  "f2": "DN250-DN400",
+  "price_fen": 7739,
+  "on_sale": false
+ },
+ {
+  "code": "PV-8-105",
+  "name": "闸阀高温型 DN25-DN50",
+  "f1": "闸阀",
+  "f2": "DN25-DN50",
+  "price_fen": 7052,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-106",
+  "name": "闸阀耐腐型 DN65-DN100",
+  "f1": "闸阀",
+  "f2": "DN65-DN100",
+  "price_fen": 6365,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-107",
+  "name": "闸阀标准型 DN125-DN200",
+  "f1": "闸阀",
+  "f2": "DN125-DN200",
+  "price_fen": 5678,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-108",
+  "name": "闸阀高温型 DN250-DN400",
+  "f1": "闸阀",
+  "f2": "DN250-DN400",
+  "price_fen": 4900,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-109",
+  "name": "闸阀耐腐型 DN450-DN600",
+  "f1": "闸阀",
+  "f2": "DN450-DN600",
+  "price_fen": 4213,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-110",
+  "name": "球阀标准型 DN25-DN50",
+  "f1": "球阀",
+  "f2": "DN25-DN50",
+  "price_fen": 3526,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-111",
+  "name": "球阀高温型 DN65-DN100",
+  "f1": "球阀",
+  "f2": "DN65-DN100",
+  "price_fen": 2839,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-112",
+  "name": "球阀耐腐型 DN125-DN200",
+  "f1": "球阀",
+  "f2": "DN125-DN200",
+  "price_fen": 2152,
+  "on_sale": false
+ },
+ {
+  "code": "PV-8-113",
+  "name": "球阀标准型 DN250-DN400",
+  "f1": "球阀",
+  "f2": "DN250-DN400",
+  "price_fen": 1465,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-114",
+  "name": "球阀高温型 DN450-DN600",
+  "f1": "球阀",
+  "f2": "DN450-DN600",
+  "price_fen": 9778,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-115",
+  "name": "止回阀耐腐型 DN65-DN100",
+  "f1": "止回阀",
+  "f2": "DN65-DN100",
+  "price_fen": 9000,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-116",
+  "name": "止回阀标准型 DN125-DN200",
+  "f1": "止回阀",
+  "f2": "DN125-DN200",
+  "price_fen": 8313,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-117",
+  "name": "止回阀高温型 DN250-DN400",
+  "f1": "止回阀",
+  "f2": "DN250-DN400",
+  "price_fen": 7626,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-118",
+  "name": "止回阀耐腐型 DN450-DN600",
+  "f1": "止回阀",
+  "f2": "DN450-DN600",
+  "price_fen": 6939,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-119",
+  "name": "离心泵标准型 DN25-DN50",
+  "f1": "离心泵",
+  "f2": "DN25-DN50",
+  "price_fen": 6252,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-120",
+  "name": "离心泵高温型 DN65-DN100",
+  "f1": "离心泵",
+  "f2": "DN65-DN100",
+  "price_fen": 5565,
+  "on_sale": false
+ },
+ {
+  "code": "PV-8-121",
+  "name": "离心泵耐腐型 DN125-DN200",
+  "f1": "离心泵",
+  "f2": "DN125-DN200",
+  "price_fen": 4878,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-122",
+  "name": "离心泵标准型 DN250-DN400",
+  "f1": "离心泵",
+  "f2": "DN250-DN400",
+  "price_fen": 4100,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-123",
+  "name": "闸阀高温型 DN25-DN50",
+  "f1": "闸阀",
+  "f2": "DN25-DN50",
+  "price_fen": 3413,
+  "on_sale": true
+ },
+ {
+  "code": "PV-8-124",
+  "name": "闸阀耐腐型 DN65-DN100",
+  "f1": "闸阀",
+  "f2": "DN65-DN100",
+  "price_fen": 2726,
+  "on_sale": true
+ }
+]

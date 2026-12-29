@@ -1,0 +1,82 @@
+{
+ "code": "00081",
+ "diff": "hard",
+ "price": 7566,
+ "ref": 9700,
+ "prefix": "PV-8-",
+ "unit": 1,
+ "industry": "工业泵阀",
+ "company": "恒流泵阀制造有限公司",
+ "company_en": "Hengliu Pump and Valve Manufacturing Co., Ltd.",
+ "dim1_key": "product_type",
+ "dim1_zh": "产品类型",
+ "dim1_en": "Product Type",
+ "dim1": [
+  [
+   "离心泵",
+   "Centrifugal Pump"
+  ],
+  [
+   "闸阀",
+   "Gate Valve"
+  ],
+  [
+   "球阀",
+   "Ball Valve"
+  ],
+  [
+   "止回阀",
+   "Check Valve"
+  ]
+ ],
+ "dim2_key": "bore",
+ "dim2_zh": "公称口径",
+ "dim2_en": "Nominal Bore",
+ "dim2": [
+  [
+   "DN25-DN50",
+   "DN25-DN50"
+  ],
+  [
+   "DN65-DN100",
+   "DN65-DN100"
+  ],
+  [
+   "DN125-DN200",
+   "DN125-DN200"
+  ],
+  [
+   "DN250-DN400",
+   "DN250-DN400"
+  ],
+  [
+   "DN450-DN600",
+   "DN450-DN600"
+  ]
+ ],
+ "nouns": [
+  [
+   "标准型",
+   "Standard"
+  ],
+  [
+   "高温型",
+   "High-temp"
+  ],
+  [
+   "耐腐型",
+   "Anti-corrosion"
+  ]
+ ],
+ "topic": "一家工业泵阀制造企业的官网——参数表、产品类型（4 类：离心泵/闸阀/球阀/止回阀）与公称口径（5 档：DN25~DN600）筛选、中英双语与询价表单。",
+ "topic_en": "An industrial pump and valve maker website: spec table, product type (centrifugal pump/gate valve/ball valve/check valve) and nominal bore (DN25-DN600) filters, bilingual UI and an inquiry form.",
+ "keywords": [
+  "工业泵阀",
+  "离心泵",
+  "闸阀",
+  "球阀",
+  "止回阀",
+  "公称口径"
+ ],
+ "pid": "8360"
+}
